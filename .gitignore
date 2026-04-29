@@ -1,0 +1,21 @@
+# Environment and credentials
+.env
+phpunit.xml
+
+# Dependencies
+vendor/
+node_modules/
+
+# Generated files
+writable/cache/
+writable/logs/
+writable/session/
+writable/uploads/
+
+# Compiled files
+public/build/
+public/dist/
+
+# OS Junk
+Thumbs.db
+.DS_Store
